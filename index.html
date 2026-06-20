@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Kanban Board</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="board-header">
+    <h1>Kanban Project Board</h1>
+    <div class="controls">
+      <input type="text" id="search-input" placeholder="Search cards..." autocomplete="off">
+      <div class="filter-group">
+        <button class="filter-btn active" data-priority="all">All</button>
+        <button class="filter-btn" data-priority="P1">P1</button>
+        <button class="filter-btn" data-priority="P2">P2</button>
+        <button class="filter-btn" data-priority="P3">P3</button>
+        <button class="filter-btn" data-priority="P4">P4</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="board-container" id="board-container">
+    </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
